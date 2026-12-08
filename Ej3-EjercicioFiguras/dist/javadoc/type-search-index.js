@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ejerciciofiguras","l":"Circulo"},{"p":"ejerciciofiguras","l":"Cuadrado"},{"p":"ejerciciofiguras","l":"EjercicioFiguras"},{"p":"ejerciciofiguras","l":"Figura"},{"p":"ejerciciofiguras","l":"Rectangulo"},{"p":"ejerciciofiguras","l":"Triangulo"}];updateSearchResults();

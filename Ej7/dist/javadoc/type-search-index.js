@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ejercicio7","l":"Ejercicio7"},{"p":"ejercicio7","l":"LlistaCursors"},{"p":"ejercicio7","l":"LlistaReferencia"},{"p":"ejercicio7","l":"LlistaReferencia2"},{"p":"ejercicio7","l":"TAD_Llista"}];updateSearchResults();

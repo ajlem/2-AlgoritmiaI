@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"exercici9","c":"Exercici9","l":"Exercici9()","u":"%3Cinit%3E()"},{"p":"exercici9","c":"Exercici9","l":"main(String[])","u":"main(java.lang.String[])"},{"p":"peak","c":"Peak","l":"peak(int[])"},{"p":"peak","c":"PeakImpl","l":"peak(int[])"},{"p":"peak","c":"PeakImpl","l":"PeakImpl()","u":"%3Cinit%3E()"}];updateSearchResults();

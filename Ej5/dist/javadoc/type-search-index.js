@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ejercicio5","l":"Ejercicio5.are"},{"p":"ejercicio5","l":"Ejercicio5"},{"p":"ejercicio5","l":"Estudiant"},{"p":"ejercicio5","l":"Persona"},{"p":"ejercicio5","l":"Professor"},{"p":"ejercicio5","l":"Ejercicio5.prog"}];updateSearchResults();
